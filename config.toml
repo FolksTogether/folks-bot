@@ -1,0 +1,11 @@
+# Settings that are safe to commit. Secrets belong in .env.
+
+# The line shown under the bot's name in the member list.
+[bot]
+status = "Building together | /help"
+
+# Channel names, without the emoji prefix.
+[channels]
+welcome = "welcome"
+rules = "rules"
+introductions = "introductions"

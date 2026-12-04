@@ -1,0 +1,45 @@
+# Shown by /resources. Up to 25 topics, and links must start with https://.
+
+[[topic]]
+name = "git"
+links = [
+    { title = "Pro Git book", url = "https://git-scm.com/book/en/v2" },
+    { title = "Learn Git Branching", url = "https://learngitbranching.js.org/" },
+]
+
+[[topic]]
+name = "open-source"
+links = [
+    { title = "How to Contribute to Open Source", url = "https://opensource.guide/how-to-contribute/" },
+    { title = "First Contributions", url = "https://github.com/firstcontributions/first-contributions" },
+]
+
+[[topic]]
+name = "javascript"
+links = [
+    { title = "The Modern JavaScript Tutorial", url = "https://javascript.info/" },
+    { title = "MDN JavaScript Guide", url = "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" },
+    { title = "Node.js Learn", url = "https://nodejs.org/en/learn" },
+]
+
+[[topic]]
+name = "rust"
+links = [
+    { title = "The Rust Programming Language", url = "https://doc.rust-lang.org/book/" },
+    { title = "Rustlings exercises", url = "https://github.com/rust-lang/rustlings" },
+    { title = "Rust by Example", url = "https://doc.rust-lang.org/rust-by-example/" },
+]
+
+[[topic]]
+name = "web"
+links = [
+    { title = "MDN Learn Web Development", url = "https://developer.mozilla.org/en-US/docs/Learn_web_development" },
+    { title = "The Odin Project", url = "https://www.theodinproject.com/" },
+]
+
+[[topic]]
+name = "linux"
+links = [
+    { title = "Linux Journey", url = "https://linuxjourney.com/" },
+    { title = "The Missing Semester", url = "https://missing.csail.mit.edu/" },
+]

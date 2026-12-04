@@ -1,0 +1,12 @@
+# Shown by /projects. Add a `url` once a repository is public.
+
+[[project]]
+name = "folks-bot"
+status = "in progress"
+description = "The FolksTogether Discord bot, written in Node.js."
+url = "https://github.com/FolksTogether/folks-bot"
+
+[[project]]
+name = "folkstogether-site"
+status = "planned"
+description = "The community website with our projects and members."

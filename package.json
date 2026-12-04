@@ -1,0 +1,21 @@
+{
+  "name": "folks-bot",
+  "version": "0.1.0",
+  "description": "The FolksTogether Discord bot",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "repository": "github:FolksTogether/folks-bot",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "smol-toml": "^1.9.1"
+  }
+}
